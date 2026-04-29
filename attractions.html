@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attractions of Chandrayyapeta</title>
+
+    <!-- Bootstrap 4 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap 4 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        body {
+            background-color: #eef5f2;
+        }
+
+        /* Header */
+        .head {
+            background-color: white;
+            padding: 10px 20px;
+        }
+
+        /* Card hover */
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Carousel images */
+        .carousel-item img {
+            height: 300px;
+            object-fit: cover;
+        }
+
+        h2 {
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        /* Active nav link */
+        .nav-link.active {
+            color: #2e7d32 !important;
+            font-weight: bold;
+            border-bottom: 2px solid #2e7d32;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER + NAVBAR -->
+
+    <hr class="my-2">
+
+    <div class="row">
+        <div class="col-md-12">
+            <nav class="navbar navbar-expand-sm bg-light sticky-top">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a href="village.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="attractions.html" class="nav-link active">Attractions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="development.html" class="nav-link">Development</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact Us</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+<!-- ATTRACTIONS CONTENT -->
+<div class="container mt-5 mb-5">
+    <h2 class="text-center mb-5">Attractions of Chandrayyapeta</h2>
+
+    <div class="row">
+
+        <!-- TEMPLE -->
+        <div class="col-md-6 mb-4">
+            <div class="card h-100 shadow">
+                <div id="templeCarousel" class="carousel slide" data-ride="carousel" data-interval="2500">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/shiv.jpeg" class="d-block w-100">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/temple2.jpg" class="d-block w-100">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/temple3.webp" class="d-block w-100">
+                        </div>
+                    </div>
+
+                    <a class="carousel-control-prev" href="#templeCarousel" data-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#templeCarousel" data-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </a>
+                </div>
+
+                <div class="card-body">
+                    <h5 class="card-title">Ancient Temples</h5>
+                    <p class="card-text">
+                        Chandrayyapeta is blessed with ancient temples reflecting
+                        deep spiritual heritage and devotion.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- WATERFALL -->
+        <div class="col-md-6 mb-4">
+            <div class="card h-100 shadow">
+                <div id="waterfallCarousel" class="carousel slide" data-ride="carousel" data-interval="2500">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/waterfall2.jpg" class="d-block w-100">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/waterfall.jpeg" class="d-block w-100">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/waterfall3.jpg" class="d-block w-100">
+                        </div>
+                    </div>
+
+                    <a class="carousel-control-prev" href="#waterfallCarousel" data-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#waterfallCarousel" data-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </a>
+                </div>
+
+                <div class="card-body">
+                    <h5 class="card-title">Rivers & Waterfalls</h5>
+                    <p class="card-text">
+                        Seasonal waterfalls provide scenic beauty and a
+                        refreshing natural environment.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- AGRICULTURE -->
+        <div class="col-md-6 mb-4">
+            <div class="card h-100 shadow">
+                <div id="agriCarousel" class="carousel slide" data-ride="carousel" data-interval="2500">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/field1.jpg" class="d-block w-100">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/field2.jpg" class="d-block w-100">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/field3.JPG" class="d-block w-100">
+                        </div>
+                    </div>
+
+                    <a class="carousel-control-prev" href="#agriCarousel" data-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#agriCarousel" data-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </a>
+                </div>
+
+                <div class="card-body">
+                    <h5 class="card-title">Green Fields</h5>
+                    <p class="card-text">
+                        Fertile agricultural lands show the true beauty
+                        of rural Andhra Pradesh.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- FESTIVALS -->
+        <div class="col-md-6 mb-4">
+            <div class="card h-100 shadow">
+                <div id="festivalCarousel" class="carousel slide" data-ride="carousel" data-interval="2500">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/festival1.jpg" class="d-block w-100">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/festival2.jpg" class="d-block w-100">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/festival3.jpg" class="d-block w-100">
+                        </div>
+                    </div>
+
+                    <a class="carousel-control-prev" href="#festivalCarousel" data-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#festivalCarousel" data-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </a>
+                </div>
+
+                <div class="card-body">
+                    <h5 class="card-title">Village Festivals</h5>
+                    <p class="card-text">
+                        Festivals are celebrated with unity, joy,
+                        and cultural pride.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

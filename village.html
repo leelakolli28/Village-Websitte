@@ -1,0 +1,172 @@
+<html>
+    <head>
+        <title> Welcome to our village</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+        <style>
+        body {
+             background-color: #e8f5e9;
+        }
+        .head {
+            background-color: white;
+            padding: 10px 20px;
+        }
+        .head img {
+            vertical-align: middle;
+        }
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+        }
+        .about{
+           text-align: left;
+        }
+        .para{
+            text-align: left;
+        }
+        .footer{
+            background-color: black;
+        }
+
+        .footer-h4{
+            text-align: center;
+            color:#ffffff;
+        }
+        </style>
+    </head>
+    <body>
+        
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="head d-flex align-items-center">
+                    <img src="logo.jpg" alt="Village Logo" width="70" height="70">
+                    <h1 class="ml-3 mb-0">Explore Our Village Chandrayyapeta</h1>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-2">
+
+        <div class="row">
+            <div class="col-md-12">
+                <nav class="navbar navbar-expand-sm bg-light sticky-top">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item"> <a href="village.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"> <a href="attractions.html" class="nav-link">Attractions</a></li>
+                        <li class="nav-item"> <a href="development.html" class="nav-link">Development</a></li>
+                        <li class="nav-item"> <a href="contact.html" class="nav-link">Contact us</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <!-- carousel -->
+        <div class="row">
+            <div class="col-md-12">
+                <div id="villageCarousel" class="carousel slide" data-ride="carousel">
+
+                    <!-- Indicators (dots) -->
+                    <ol class="carousel-indicators">
+                        <li data-target="#villageCarousel" data-slide-to="0" class="active"></li>
+                        <li data-target="#villageCarousel" data-slide-to="1"></li>
+                        <li data-target="#villageCarousel" data-slide-to="2"></li>
+                        <li data-target="#villageCarousel" data-slide-to="3"></li>
+                    </ol>
+        
+                    <!-- Images -->
+                    <div class="carousel-inner">
+        
+                        <div class="carousel-item active">
+                            <img src="carousel-2.jpeg" class="d-block w-100" alt="Village Image 1">
+                        </div>
+        
+                        <div class="carousel-item">
+                            <img src="field.avif" class="d-block w-100" alt="Village Image 2">
+                        </div>
+        
+                        <div class="carousel-item">
+                            <img src="images/nature.jpg" class="d-block w-100" alt="Village Image 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="carousel-3.jpeg" class="d-block w-100" alt="Village Image 3">
+                        </div>
+        
+                    </div>
+        
+                    <!-- Left & Right controls -->
+                    <a class="carousel-control-prev" href="#villageCarousel" role="button" data-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </a>
+        
+                    <a class="carousel-control-next" href="#villageCarousel" role="button" data-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </a>
+        
+                </div>
+        
+            </div>
+        </div>
+        <div class="container">
+        <!-- About Our Village Section -->
+        <div class="row mt-5 mb-5 align-items-center">
+            <!-- Left Side: About Text -->
+            <div class="col-md-6">
+                <h2 class="about">About Our Village</h2>
+                <p class="para">
+                    <strong><i>Chandrayyapeta</i></strong> is a peaceful and culturally rich village located in  <strong> K.Kotapadu Mandal, Anakapalli District, </strong>
+                    in the state of <strong>Andhra Pradesh.</strong> Surrounded by lush greenery and fertile agricultural lands, the village reflects the 
+                    true essence of rural life with strong community values, unity, and age-old traditions.<br>
+                    Our village is blessed with beautiful natural and spiritual attractions. Ancient temples in and around Chandrayyapeta hold 
+                    great religious significance and attract devotees during festivals and special occasions. 
+                    The nearby rivers and waterfalls add to the scenic beauty of the village, offering a calm and refreshing environment for both 
+                    villagers and visitors.<br>
+                    Agriculture is the main livelihood of the people, with crops grown using traditional and modern farming methods
+                    Chandrayyapeta is known for its peaceful atmosphere, clean surroundings, and warm hospitality. Festivals, cultural programs, and
+                    village celebrations are observed with great enthusiasm, preserving our rich heritage and passing it on to future generations.<br>
+                    Overall, Chandrayyapeta is a village where nature, culture, and tradition live in harmony, making it a wonderful place to live and visit.
+                </p>
+            </div>
+            <div class="col-md-3">
+                <video controls width="600" height="600">
+                    <source src="village-video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+    </div>
+</div>
+
+<div class="container-fluid "></div>
+    <h2 class="text-center mb-4">Our Village Location</h2>
+    <div class="row">
+        <div class="col-md-12">
+            <iframe 
+                src="https://www.google.com/maps?q=Chandrayyapeta,Andhra%20Pradesh&output=embed"
+                width="100%" 
+                height="400" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+</div>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-12">
+            <footer class="footer">
+                <h4>Chandrayyapeta</h4>
+                <p>
+                    A peaceful village rich in nature, culture, and traditions.
+                </p>
+            </footer>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Chandrayyapeta</title>
+
+    <!-- Bootstrap 4 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        body {
+            background-color: #eef5f2;
+        }
+
+        h2 {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        .card {
+            border-radius: 12px;
+        }
+
+        .icon {
+            font-size: 30px;
+            color: #2e7d32;
+        }
+
+        .btn-custom {
+            background-color: #2e7d32;
+            color: white;
+        }
+
+        .btn-custom:hover {
+            background-color: #256628;
+        }
+
+        .nav-link.active {
+            color: #2e7d32 !important;
+            font-weight: bold;
+            border-bottom: 2px solid #2e7d32;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-sm bg-light sticky-top">
+    <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a href="village.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="attractions.html" class="nav-link">Attractions</a></li>
+        <li class="nav-item"><a href="development.html" class="nav-link">Development</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link active">Contact Us</a></li>
+    </ul>
+</nav>
+
+<!-- CONTACT SECTION -->
+<div class="container mt-5 mb-5">
+    <h2 class="text-center mb-5">Contact Us</h2>
+
+    <div class="row">
+
+        <!-- CONTACT DETAILS -->
+        <div class="col-md-5 mb-4">
+            <div class="card h-100 p-4">
+                <h4 class="mb-4">Village Information</h4>
+
+                <p><span class="icon">📍</span> <strong>Village:</strong> Chandrayyapeta</p>
+                <p><span class="icon">📮</span> <strong>Post:</strong> K.Santhapalem</p>
+                <p><span class="icon">🏢</span> <strong>Mandal:</strong> K.Kotapadu</p>
+                <p><span class="icon">📞</span> <strong>Phone:</strong> +91 9009527413</p>
+                <p><span class="icon">📧</span> <strong>Email:</strong> chandrayyapeta@gmail.com</p>
+                <p><span class="icon">🕒</span> <strong>Office Hours:</strong> 10 AM – 5 PM</p>
+            </div>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="col-md-7 mb-4">
+            <div class="card h-100 p-4">
+                <h4 class="mb-4">Send Us a Message</h4>
+
+                <form>
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" class="form-control" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" class="form-control" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea class="form-control" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-custom">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
